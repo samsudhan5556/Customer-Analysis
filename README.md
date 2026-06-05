@@ -51,3 +51,14 @@ A heatmap is also used to visually represent correlations between variables.
 The final processed dataset is saved as a CSV file for future use.
 This allows the data to be reused for machine learning or further analysis.
 Saving ensures reproducibility and easy sharing of the dataset.
+<img width="589" height="450" alt="image" src="https://github.com/user-attachments/assets/f55b1373-11f3-4867-8524-1a83f7be6791" />
+<img width="389" height="411" alt="image" src="https://github.com/user-attachments/assets/c65b9236-603d-4961-ba1a-cd6f2871b726" />
+<img width="589" height="455" alt="image" src="https://github.com/user-attachments/assets/cdeeb733-16bb-4402-9bc5-4b10f09b53c9" />
+<img width="570" height="455" alt="image" src="https://github.com/user-attachments/assets/fc2f1523-f631-46ca-acda-9e189b080cb1" />
+<img width="552" height="435" alt="image" src="https://github.com/user-attachments/assets/aeb2b55f-ba54-45df-a1da-ece719b99acc" />
+<img width="627" height="535" alt="image" src="https://github.com/user-attachments/assets/4e37c90c-28c5-42d4-ac1c-1de11cd5f73f" />
+
+
+
+
+
